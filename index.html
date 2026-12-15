@@ -599,7 +599,7 @@ function rig19(svg){const cx=330,cy=262,R=195,r=140,g=S('g',{},svg);table(g,cx,c
   const inc=ray(g),out=ray(g),bk=ray(g,1.6),src=source(svg);src.set(cx-R-22,cy,0);
   return{cx,cy,R,set(t1,t2,o=1){g.setAttribute('transform',`rotate(${-t1} ${cx} ${cy})`);const[sx,sy]=P(cx,cy,R+22,180+t1),[ex,ey]=P(cx,cy,R-2,t2),[bx,by]=P(cx,cy,R-2,180-t1);
     inc.set(sx,sy,cx,cy);out.set(cx,cy,ex,ey,o);bk.set(cx,cy,bx,by,.22*o);a1.setAttribute('d',arc(cx,cy,62,180,180+t1));a2.setAttribute('d',arc(cx,cy,62,0,t2));a2.setAttribute('opacity',o)}}}
-A.st19a=svg=>{const cx=330,cy=262,R=195,r=140;table(svg,cx,cy,R);
+A.st19a=svg=>{const cx=560,cy=262,R=195,r=140;table(svg,cx,cy,R);
   const lg=S('g',{},svg);S('path',{d:`M${cx},${cy-r}A${r},${r} 0 0 1 ${cx},${cy+r}Z`,fill:'url(#gAcr)',stroke:'#2f7fb0','stroke-width':2.2},lg);hlSemi(lg,cx,cy,r);
   const sq=S('path',{d:`M${cx},${cy-18}h-18v18`,fill:'none',stroke:INK,'stroke-width':1.8},svg);
   const inc=ray(svg),out=ray(svg),src=source(svg);src.set(cx-R-22,cy,0);

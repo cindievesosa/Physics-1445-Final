@@ -637,12 +637,11 @@ A.st19a=svg=>{const cx=330,cy=262,R=195,r=140;table(svg,cx,cy,R);
 A.st19b=svg=>{const R9=rig19(svg),{cx,cy,R}=R9;
   S('path',{d:arc(cx,cy,R+30,58,104),fill:'none',stroke:'#9a9a9a','stroke-width':2.4,'stroke-linecap':'round'},svg);
   {const[x,y]=P(cx,cy,R+30,58);S('path',{d:`M${x},${y}l14,-4l-6,13z`,fill:'#9a9a9a',transform:`rotate(-20 ${x} ${y})`},svg)}
-  const tI=tag(svg),fc=pop(svg,620,90),big=T('',{x:780,y:330,'text-anchor':'middle','font-size':84,'font-weight':600,style:'font-variant-numeric:tabular-nums'},svg);
+  const tI=tag(svg),big=T('',{x:780,y:330,'text-anchor':'middle','font-size':84,'font-weight':600,style:'font-variant-numeric:tabular-nums'},svg);
   T('angle of incidence θ₁',{x:780,y:372,'text-anchor':'middle','font-size':18,style:'fill:#6b6b6b'},svg);
   const N=8,D=1.5,END=N*D+2;
   return{rest:N*D-.1,update(t){t%=END;const k=Math.min(Math.floor(t/D),N-1),u=t-k*D,e=ease(u/.8),t1=lerp(k?TI[k-1]:0,TI[k],e),t2=lerp(k?ACR[k-1]:0,ACR[k],e);
-    R9.set(t1,t2,.35);tI.set(cx,cy,R,180,`θ₁ ${fmt(t1)}°`,t1>2?1:0);big.textContent=`${Math.round(t1)}°`;
-    fc.set('Turn the table, not the laser','10° steps from 10° to 80°',ease((t-.3)/.4))}}};
+    R9.set(t1,t2,.35);tI.set(cx,cy,R,180,`θ₁ ${fmt(t1)}°`,t1>2?1:0);big.textContent=`${Math.round(t1)}°`;}}};
 A.st19c=svg=>{const R9=rig19(svg),{cx,cy,R}=R9,tO=tag(svg);
   const mg=S('circle',{r:28,fill:'none',stroke:INK,'stroke-width':2.4},svg);
   const x0=660,c1=730,c2=870,y0=60,rh=40;

@@ -1,6 +1,6 @@
 # Physics final
 
-## [▶ Open the presentation](https://raw.githack.com/cindievesosa/Physics-1445-Final/main/index.html)
+## [▶ Open the presentation](https://raw.githack.com/cindievesosa/Physics-1445-Final/main/present.html)
 
 Animated presentation for PHYS 1442 Labs 19 and 20: reflection, refraction and image formation.
 

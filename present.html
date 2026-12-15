@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reflection, Refraction and Image Formation · Labs 19 &amp; 20</title>
+<style>html,body{margin:0;height:100%;background:#fff}</style></head><body>
+<script>
+(async()=>{
+  const R='cindievesosa/Physics-1445-Final';
+  const show=h=>{document.open();document.write(h);document.close()};
+  try{
+    const sha=(await (await fetch(`https://api.github.com/repos/${R}/commits/main`,{headers:{Accept:'application/vnd.github.sha'},cache:'no-store'})).text()).trim();
+    if(!/^[0-9a-f]{40}$/.test(sha))throw 0;
+    const r=await fetch(`https://raw.githubusercontent.com/${R}/${sha}/deck.html`,{cache:'no-store'});
+    if(!r.ok)throw 0;show(await r.text());
+  }catch(e){
+    try{const r=await fetch('deck.html?'+Date.now(),{cache:'no-store'});if(r.ok)return show(await r.text())}catch(_){}
+    location.replace('deck.html');
+  }
+})();
+</script>
+</body></html>

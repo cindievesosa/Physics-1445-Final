@@ -253,6 +253,7 @@ A.snell=svg=>{const cx=300,cy=250,L=230,n2=1.5,sp=30;
   const a1=S('path',{fill:'none',stroke:INK,'stroke-width':1.4},svg),a2=S('path',{fill:'none',stroke:INK,'stroke-width':1.4},svg),l1=T('θ₁',{'font-size':20,'text-anchor':'middle'},svg),l2=T('θ₂',{'font-size':20,'text-anchor':'middle'},svg);
   const bk=ray(svg,1.6),inc=ray(svg),out=ray(svg),wv=S('g',{},svg);
   const c1=pop(svg,590,70),c2=pop(svg,590,150),c3=pop(svg,590,250);
+  [[175,['Light bends toward the normal','as it slows down in acrylic']],[295,['n₁ sin θ₁ = n₂ sin θ₂ tells us','exactly how much it bends']]].forEach(([y,ls])=>{S('circle',{cx:598,cy:y-8,r:4.5,fill:INK},svg);ls.forEach((l,i)=>T(l,{x:618,y:y+i*31,'font-size':23},svg))});
   return{rest:3,update(t){const t1=10+60*(1-Math.cos(t*2*Math.PI/10))/2,t2=deg(Math.asin(sd(t1)/n2));
     const[sx,sy]=P(cx,cy,L,270-t1),[ex,ey]=P(cx,cy,L,90-t2),[bx,by]=P(cx,cy,L*.8,270+t1);
     inc.set(sx,sy,cx,cy);out.set(cx,cy,ex,ey);bk.set(cx,cy,bx,by,.2);

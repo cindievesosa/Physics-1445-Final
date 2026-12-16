@@ -8,6 +8,18 @@ This is how the Labs 19 & 20 presentation in this repo was made. You don't need 
 - Drawings of the lab equipment made in code (SVG), so they stay sharp at any size.
 - Animations that play when you reach a slide: light rays moving, the ray table turning, data points landing on a graph, an image going from blurry to sharp.
 
+## Use Figma for the look, Claude for the motion
+
+[Figma](https://www.figma.com) is a great place to get clip art and icons, or to design your slides in general. Think of Claude as the part that animates them.
+
+A good way to split the work:
+
+1. **Design in Figma.** Lay out your slides, pick fonts and colors, and find or draw clip art of your equipment (lasers, lenses, mirrors, screens).
+2. **Export what you made.** Select a drawing or frame and use **Export → SVG** (best for animating, because each shape stays separate) or **PNG** for photos and screenshots.
+3. **Give it to Claude to animate.** Attach the files and say what should move. For example: "Use this lens and laser from my Figma file. Make the laser beam travel to the lens and bend as it goes through."
+
+Claude can also draw everything from scratch, like this presentation, but starting from Figma gives you more control over how it looks.
+
 ## Step 1 · Give Claude your material
 
 Start a chat with Claude and share:

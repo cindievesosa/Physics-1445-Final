@@ -78,7 +78,11 @@ Refer to slides by number or title and say exactly what to change:
 
 You can also leave a comment directly on a part of the slide in Claude's viewer (for example "Remove this" on a line), or edit it yourself there.
 
-## Step 6 · Practice what to say
+## Step 6 · Do the research and check it
+
+Ask Claude to work out every number from your data and explain where it came from, then compare it to your data sheet. All the research for this project is in [RESEARCH.md](RESEARCH.md).
+
+## Step 7 · Practice what to say
 
 Ask Claude to explain each slide and write what to say:
 
@@ -86,7 +90,7 @@ Ask Claude to explain each slide and write what to say:
 - "What does the 1 and 1.5 mean?"
 - "Only show me how to present it from all the slides I asked you to go through"
 
-## Step 7 · Save and share
+## Step 8 · Save and share
 
 1. Ask Claude to save the presentation as a standalone HTML file.
 2. Make a GitHub repository and connect it to Claude (or ask Claude to push the file to it).

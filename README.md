@@ -11,3 +11,7 @@ Website version (once GitHub Pages is turned on): https://cindievesosa.github.io
 ## Make your own
 
 [How to make animated presentations with Claude](HOW-TO-MAKE-ANIMATIONS.md): the steps and prompts used to build this one.
+
+## Research
+
+[Research behind the presentation](RESEARCH.md): data sources, every calculation, what the results mean, and the physics used on the slides.
